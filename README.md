@@ -7,12 +7,6 @@
 ## Install
 
 ```sh
-pip install pofish
-```
-
-Or from source:
-
-```sh
 git clone https://github.com/null102/pofish
 cd pofish
 pip install -e .
